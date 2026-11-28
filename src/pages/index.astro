@@ -20,8 +20,8 @@ import Layout from '../layouts/Layout.astro';
       <p class="home-bio">I write songs to remind us of our brilliance. I teach people how to mine their own life for truth, beauty, and messy expression. I take your "writer's block" excuse personally.</p>
       <svg class="doodle-arrow" width="52" height="38" viewBox="0 0 52 38" fill="none" aria-hidden="true"><path d="M6 5 C 14 4, 38 16, 44 30" stroke="#c4783a" stroke-width="2.2" stroke-linecap="round"/><path d="M37 27 L44 30 L40 22" stroke="#c4783a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <div class="home-ctas">
-        <a href="/mess-is-medicine" class="btn btn-primary">Join the next creative challenge →</a>
-        <a href="#music" class="btn btn-ghost">hear the music ↓</a>
+        <a href="#live" class="btn btn-primary">Watch me live ↓</a>
+        <a href="#music" class="btn btn-ghost">Listen on Spotify ↓</a>
       </div>
     </div>
     <div class="home-hero-img">
@@ -45,61 +45,46 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </div>
 
-  <!-- ── MUSIC ── -->
+  <!-- ── FEATURED LIVE PERFORMANCE ── -->
+  <section class="music-section" id="live">
+    <span class="annotation">the real deal, live at the piano</span>
+    <h2>Shinier — live</h2>
+    <div class="yt-frame" style="max-width:950px;margin:24px auto 0">
+      <iframe src="https://www.youtube.com/embed/Hvs8yhVUXIo" title="Justina Shandler — Shinier (live)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- ── RECORDED MUSIC ── -->
   <section class="music-section" id="music">
     <div class="music-layout">
       <div class="music-photo-wrap">
         <img src="/images/studio-2.jpg" alt="Justina in the studio" class="studio-photo">
-
       </div>
       <div class="music-content">
-        <span class="annotation">the music</span>
+        <span class="annotation">the recorded stuff</span>
         <h2>Your self-love soundtrack<br>just got sparklier.</h2>
-        <p>Stream on Spotify, Apple Music, wherever you get your music.</p>
+        <p>Listen on Spotify, and find my music wherever you stream.</p>
         <div class="spotify-wrap">
-          <iframe
-            style="border-radius:4px"
-            src="https://open.spotify.com/embed/artist/6nafo2qIWXzs72eSj1ZJMw?utm_source=generator"
-            width="100%"
-            height="152"
-            frameborder="0"
-            allowfullscreen
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy"
-          ></iframe>
-        </div>
-        <div class="yt-wrap">
-          <span class="annotation yt-label">hear me live, without autotune</span>
-          <div class="yt-frame">
-            <iframe
-              src="https://www.youtube.com/embed/fbPtmLC6zfA"
-              width="100%"
-              height="100%"
-              frameborder="0"
-              allowfullscreen
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              loading="lazy"
-              title="Justina Shandler live"
-            ></iframe>
-          </div>
+          <iframe title="Justina Shandler on Spotify" src="https://open.spotify.com/embed/artist/6nafo2qIWXzs72eSj1ZJMw?utm_source=generator" width="100%" height="352" style="border:0;border-radius:12px" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── MIM PROMO ── -->
-  <section class="mim-promo">
-    <div class="mim-promo-inner">
-      <div class="mim-promo-text">
-        <span class="annotation annotation-light">starting march 22</span>
-        <h2>30 days.<br>$250.<br>No excuses.</h2>
-        <p>Mess Is Medicine is the 30 day creative challenge for the clipboard-carrying perfectionist in you who secretly wants to let down their hair and scream a little.</p>
-        <a href="/mess-is-medicine" class="btn btn-cream">....okay let's get weird</a>
-      </div>
-      <div class="mim-promo-img">
-        <img src="/images/mim-promo.jpg" alt="Justina at the piano">
-      </div>
-    </div>
+  <!-- ── LIVE SHOWS ── -->
+  <section class="music-section" id="shows" style="padding-top:20px;text-align:center">
+    <span class="annotation">come hear it in person</span>
+    <h2>Live shows &amp; booking</h2>
+    <p>Want to catch a show or have me play yours? Let's make some noise.</p>
+    <a href="/contact" class="btn btn-primary">Shows &amp; booking →</a>
+  </section>
+
+  <!-- ── WORKSHOPS (SECONDARY) ── -->
+  <section class="music-section" style="text-align:center;padding-top:24px;padding-bottom:48px">
+    <span class="annotation">more ways to make a beautiful mess</span>
+    <h2>Workshops &amp; creative challenges</h2>
+    <p>Past adventures, and whatever wild thing comes next.</p>
+    <a href="/mess-is-medicine" class="btn btn-ghost">Explore workshops &amp; challenges →</a>
   </section>
 
   <!-- ── EMAIL SIGNUP ── -->
