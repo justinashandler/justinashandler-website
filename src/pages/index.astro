@@ -6,7 +6,7 @@ import Layout from '../layouts/Layout.astro';
   title="Justina Shandler"
   activePage="home"
   description="Big feelings with terrible manners. Music for people exhausted by the performance of being human. Your mess is medicine."
-  ogImage="/images/hero-collage-v2.jpg"
+  ogImage="/images/hero-portrait-2026.jpg"
 >
 
   <!-- ── HERO ── -->
@@ -25,7 +25,7 @@ import Layout from '../layouts/Layout.astro';
       </div>
     </div>
     <div class="home-hero-img">
-      <img src="/images/hero-collage-v2.jpg" alt="Collage of five original Justina Shandler portraits" style="border-radius:4px;box-shadow:6px 8px 32px rgba(42,21,9,.18)">
+      <img class="hero-portrait" src="/images/hero-portrait-2026.jpg" alt="Justina Shandler in a purple studio portrait" style="border-radius:4px;box-shadow:6px 8px 32px rgba(42,21,9,.18)">
     </div>
   </section>
 
@@ -107,4 +107,9 @@ import Layout from '../layouts/Layout.astro';
   .past-shows li { display: grid; grid-template-columns: minmax(110px, .8fr) 1.5fr; gap: 18px; align-items: baseline; padding: 14px 4px; border-bottom: 1px solid rgba(42,21,9,.25); }
   .past-shows time { font-size: .85rem; opacity: .8; }
   @media (max-width: 480px) { .past-shows li { gap: 10px; grid-template-columns: 100px 1fr; font-size: .9rem; } }
+  .home-hero-img .hero-portrait { width: 100%; max-width: 650px; height: auto; right: 0; display: block; }
+  @media (max-width: 900px) {
+    .home-hero-img { margin-top: 28px; }
+    .home-hero-img .hero-portrait { width: 100%; max-width: 600px; }
+  }
 </style>
