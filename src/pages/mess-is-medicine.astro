@@ -9,7 +9,11 @@ import Layout from '../layouts/Layout.astro';
   ogImage="/images/mim-color.png"
 >
 
-  <div class="cr-wrap">\n    <div role="status" style="max-width:900px;margin:24px auto;padding:18px 24px;background:#faf7ee;color:#2a1509;border:2px solid #2a1509;border-radius:8px;text-align:center"><strong>Past challenge · March 22 – April 21, 2026</strong><p style="margin:8px 0 0">This edition has ended and registration is closed. Stay tuned for future workshops and creative challenges.</p></div>
+  <div class="cr-wrap">
+    <section class="past-challenge-notice" aria-label="Past challenge">
+      <strong>Past challenge · March 22 – April 21, 2026</strong>
+      <p>This edition has ended and registration is closed. Stay tuned for future workshops and creative challenges.</p>
+    </section>
 
     <!-- ── HERO CARD ── -->
     <div class="cr-card">
@@ -386,12 +390,12 @@ import Layout from '../layouts/Layout.astro';
 
         <div class="faq-item">
           <h3>Will you offer this challenge again?</h3>
-          <p>No. I offer 3–4 challenges a year, but each has its own unique flavor. This one is Mess Is Medicine. If you're feeling drawn to this particular vibe, pull the trigger.</p>
+          <p>Each challenge has its own unique flavor. This edition of Mess Is Medicine has ended. Join my mailing list for updates on future programs.</p>
         </div>
 
         <div class="faq-item">
           <h3>When's the deadline to join?</h3>
-          <p>We begin March 22. The deadline to join is also March 22.</p>
+          <p>This edition began March 22, 2026. Registration is now closed.</p>
         </div>
 
         <div class="faq-item">
@@ -425,14 +429,14 @@ import Layout from '../layouts/Layout.astro';
 
     <!-- ── BOTTOM BUY ── -->
     <section class="buy-section">
-      <h2>Ready to stop waiting?</h2>
-      <p class="buy-sub">30 days. 2 minutes a day. A room full of people doing it with you.</p>
-      <p class="cr-price">Play Pass: <strong>$250</strong></p>
+      <h2>Until the next beautiful mess.</h2>
+      <p class="buy-sub">Stay in the loop for future creative workshops and challenges.</p>
+      
       <span class="btn btn-primary" aria-label="Registration closed">Registration closed · Past event</span>
       <div class="trust-badges">
-        <span>🔒 Secure checkout via Stripe</span>
+        
         <span>📅 March 22 – April 21, 2026</span>
-        <span>👥 30 spots max</span>
+        
       </div>
       <p class="buy-note">Questions? <a href="/contact">Reach out here.</a></p>
     </section>
@@ -440,3 +444,25 @@ import Layout from '../layouts/Layout.astro';
   </div>
 
 </Layout>
+
+<style>
+  .past-challenge-notice {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+    margin: 0 auto 72px;
+    padding: 18px 22px;
+    background: #faf7ee;
+    color: #2a1509;
+    border: 1px solid #2a1509;
+    border-radius: 8px;
+    text-align: center;
+    overflow-wrap: break-word;
+    line-height: 1.55;
+  }
+  .past-challenge-notice strong { display: block; }
+  .past-challenge-notice p { margin: 8px 0 0; }
+  @media(max-width: 480px) {
+    .past-challenge-notice { margin-bottom: 64px; padding: 16px; font-size: .9rem; }
+  }
+</style>
