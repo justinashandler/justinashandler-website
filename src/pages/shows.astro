@@ -1,0 +1,75 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PastShows from '../components/PastShows.astro';
+---
+<Layout title="Shows & Booking — Justina Shandler" activePage="shows"
+  description="Catch Austin-based singer-songwriter and pianist Justina Shandler live, or inquire about booking a performance."
+  ogImage="/images/about-piano.jpg">
+  <main class="page-content shows-page">
+    <header class="shows-intro">
+      <span class="annotation">come hear it in person</span>
+      <h1>Shows &amp; booking.</h1>
+      <p>Big feelings. A piano. Possibly some inappropriate banter.</p>
+      <a class="btn btn-primary" href="#booking">Book a show ↓</a>
+    </header>
+
+    <section class="schedule" aria-labelledby="upcoming-heading">
+      <h2 id="upcoming-heading">Upcoming shows</h2>
+      <p>More dates coming soon. Follow me on <a href="https://www.instagram.com/justinashandler/" target="_blank" rel="noopener noreferrer">Instagram</a> for announcements.</p>
+      <PastShows heading="Past shows · Austin, TX" />
+    </section>
+
+    <section id="booking" class="booking-section" aria-labelledby="booking-heading">
+      <div class="booking-intro">
+        <img src="/images/about-piano.jpg" alt="Justina smiling while playing an upright piano" loading="lazy" />
+        <span class="annotation">let's make some noise</span>
+        <h2 id="booking-heading">Book me.</h2>
+        <p>I'm an Austin-based singer-songwriter and pianist, available for listening rooms, house concerts, private events and other places where people like to feel things.</p>
+        <p>Tell me a little about what you have in mind.</p>
+      </div>
+      <form action="https://formspree.io/f/xlgprkne" method="POST">
+        <input type="hidden" name="_subject" value="New show booking inquiry from justinashandler.com" />
+        <div class="form-group">
+          <label for="booking-name">Name</label>
+          <input type="text" id="booking-name" name="name" autocomplete="name" required />
+        </div>
+        <div class="form-group">
+          <label for="booking-email">Email</label>
+          <input type="email" id="booking-email" name="email" autocomplete="email" required />
+        </div>
+        <div class="form-group">
+          <label for="event-date">Event date or timeframe</label>
+          <input type="text" id="event-date" name="event_date" placeholder="A date, a month, or still figuring it out" />
+        </div>
+        <div class="form-group">
+          <label for="event-location">Venue / location</label>
+          <input type="text" id="event-location" name="venue_location" placeholder="Venue name or city" />
+        </div>
+        <div class="form-group">
+          <label for="booking-message">Tell me about your event</label>
+          <textarea id="booking-message" name="message" required placeholder="Type of event, audience size, set length, budget, or whatever you know so far."></textarea>
+        </div>
+        <button class="form-submit" type="submit">Send booking inquiry →</button>
+      </form>
+    </section>
+    <p class="other-contact">Not about a show? <a href="/contact">Say hello here.</a></p>
+  </main>
+</Layout>
+<style>
+  .shows-page { max-width: 1000px; }
+  .shows-intro { text-align: center; padding: 48px 0 40px; }
+  .shows-intro .annotation, .booking-intro .annotation { margin-bottom: 14px; }
+  .shows-intro h1 { font-size: clamp(2.7rem, 6vw, 5rem); }
+  .schedule { text-align: center; padding: 28px 0 56px; }
+  .schedule a, .other-contact a { color: var(--text); text-underline-offset: 4px; }
+  .schedule > p { max-width: 560px; margin: 0 auto; }
+  .booking-section { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 56px; border-top: 1px solid rgba(42,21,9,.25); padding: 56px 0 30px; scroll-margin-top: 24px; }
+  .booking-intro img { width: 100%; max-width: 360px; height: auto; border-radius: 4px; box-shadow: 5px 7px 22px rgba(42,21,9,.15); margin-bottom: 24px; display: block; }
+  .booking-section .form-submit { max-width: 100%; white-space: normal; }
+  .other-contact { text-align: center; margin: 36px 0 20px; }
+  @media (max-width: 768px) {
+    .shows-intro { padding-top: 18px; }
+    .booking-section { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
+    .booking-intro img { max-width: 280px; }
+  }
+</style>
