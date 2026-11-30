@@ -60,8 +60,9 @@ const siteUrl = "https://justinashandler.com";
   <nav class="nav">
     <a class="nav-logo" href="/">Justina Shandler</a>
     <ul class="nav-links">
-      <li><a class={activePage === 'mess-is-medicine' ? 'active' : ''} href="/mess-is-medicine">Workshops &amp; Challenges</a></li>
+      <li><a class={activePage === 'shows' ? 'active' : ''} aria-current={activePage === 'shows' ? 'page' : undefined} href="/shows">Shows</a></li>
       <li><a class={activePage === 'about' ? 'active' : ''} href="/about">About</a></li>
+      <li><a class={activePage === 'mess-is-medicine' ? 'active' : ''} href="/mess-is-medicine">Workshops &amp; Challenges</a></li>
       <li><a class={activePage === 'contact' ? 'active' : ''} href="/contact">Contact</a></li>
     </ul>
   </nav>
@@ -72,3 +73,11 @@ const siteUrl = "https://justinashandler.com";
 
 </body>
 </html>
+
+<style>
+  @media (max-width: 600px) {
+    .nav { flex-wrap: wrap; gap: 10px; }
+    .nav-links { flex-wrap: wrap; row-gap: 8px; column-gap: 16px; }
+    .nav-logo { flex: 0 0 100%; }
+  }
+</style>
