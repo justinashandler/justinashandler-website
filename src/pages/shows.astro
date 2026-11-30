@@ -19,6 +19,16 @@ import PastShows from '../components/PastShows.astro';
       <PastShows heading="Past shows · Austin, TX" />
     </section>
 
+    <section class="live-clips" aria-labelledby="clips-heading">
+      <span class="annotation">no studio magic required</span>
+      <h2 id="clips-heading">Hear me live.</h2>
+      <div class="clip-grid">
+        <div><div class="yt-frame"><iframe src="https://www.youtube.com/embed/Hvs8yhVUXIo" title="Shinier — live" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>Shinier</h3></div>
+        <div><div class="yt-frame"><iframe src="https://www.youtube.com/embed/fbPtmLC6zfA" title="Justina Shandler live performance" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><h3>More live music</h3></div>
+      </div>
+      <p><a href="https://www.youtube.com/@justinashandlermusic" target="_blank" rel="noopener noreferrer">More videos on YouTube →</a></p>
+    </section>
+
     <section id="booking" class="booking-section" aria-labelledby="booking-heading">
       <div class="booking-intro">
         <img src="/images/about-piano.jpg" alt="Justina smiling while playing an upright piano" loading="lazy" />
@@ -72,4 +82,11 @@ import PastShows from '../components/PastShows.astro';
     .booking-section { grid-template-columns: 1fr; gap: 24px; padding-top: 32px; }
     .booking-intro img { max-width: 280px; }
   }
+  .live-clips { padding: 0 0 48px; text-align: center; }
+  .live-clips .annotation { margin-bottom: 12px; }
+  .clip-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; margin: 24px 0; }
+  .clip-grid iframe { border: 0; }
+  .clip-grid h3 { margin: 12px 0 0; }
+  .live-clips a { color: var(--text); text-underline-offset: 4px; }
+  @media (max-width: 680px) { .clip-grid { grid-template-columns: 1fr; } }
 </style>
