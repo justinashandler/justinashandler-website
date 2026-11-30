@@ -1,0 +1,28 @@
+---
+interface Props {
+  heading?: string;
+}
+const { heading = 'Recent shows · Austin, TX' } = Astro.props;
+const shows = [
+  { date: '2026-11-28', label: 'Nov 28, 2026', venue: 'Starfruit Lounge' },
+  { date: '2026-11-15', label: 'Nov 15, 2026', venue: 'Private house show' },
+  { date: '2026-09-25', label: 'Sep 25, 2026', venue: 'SWRFA' },
+];
+---
+<div class="past-shows">
+  <h3>{heading}</h3>
+  <ul>
+    {shows.map(show => (
+      <li><time datetime={show.date}>{show.label}</time><span>{show.venue}</span></li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .past-shows { max-width: 620px; margin: 42px auto 0; text-align: left; }
+  .past-shows h3 { text-align: center; margin-bottom: 16px; }
+  .past-shows ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(42,21,9,.25); }
+  .past-shows li { display: grid; grid-template-columns: minmax(110px, .8fr) 1.5fr; gap: 18px; align-items: baseline; padding: 14px 4px; border-bottom: 1px solid rgba(42,21,9,.25); }
+  .past-shows time { font-size: .85rem; opacity: .8; }
+  @media (max-width: 480px) { .past-shows li { gap: 10px; grid-template-columns: 100px 1fr; font-size: .9rem; } }
+</style>
