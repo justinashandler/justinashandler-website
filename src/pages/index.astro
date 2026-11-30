@@ -5,7 +5,7 @@ import Layout from '../layouts/Layout.astro';
 <Layout
   title="Justina Shandler"
   activePage="home"
-  description="Big feelings with terrible manners. Music for people exhausted by the performance of being human. No polishing required."
+  description="Big feelings with terrible manners. Music for people exhausted by the performance of being human. Your mess is medicine."
   ogImage="/images/hero-collage-v2.jpg"
 >
 
@@ -16,8 +16,8 @@ import Layout from '../layouts/Layout.astro';
       <h1 class="home-name">Justina<br>Shandler.</h1>
       <svg class="scribble-hero" viewBox="0 0 360 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 7 C 55 1, 110 13, 175 6 C 240 0, 300 12, 358 7" stroke="#c4783a" stroke-width="2.5" stroke-linecap="round"/></svg>
       <p class="home-roles">Big feelings with terrible manners.</p>
-      <p class="hero-cred">✦ top 2% streamed songwriter · Muso.AI 2025</p>
-      <p class="home-bio">I make music for people exhausted by the performance of being human. Shame, contradictions, reckless hearts, and the deeply inconvenient desire to be loved exactly as we are. No polishing required.</p>
+      <p class="hero-cred">✦ top 2% streamed songwriter · Muso.AI 2026</p>
+      <p class="home-bio">I make music for people exhausted by the performance of being human. I welcome your shame, your contradictions, your reckless heart, and your desire to be loved as is. Your mess is medicine.</p>
       <svg class="doodle-arrow" width="52" height="38" viewBox="0 0 52 38" fill="none" aria-hidden="true"><path d="M6 5 C 14 4, 38 16, 44 30" stroke="#c4783a" stroke-width="2.2" stroke-linecap="round"/><path d="M37 27 L44 30 L40 22" stroke="#c4783a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <div class="home-ctas">
         <a href="#live" class="btn btn-primary">Watch me live ↓</a>
@@ -28,22 +28,6 @@ import Layout from '../layouts/Layout.astro';
       <img src="/images/hero-collage-v2.jpg" alt="Collage of five original Justina Shandler portraits" style="border-radius:4px;box-shadow:6px 8px 32px rgba(42,21,9,.18)">
     </div>
   </section>
-
-  <!-- ── TICKER ── -->
-  <div class="ticker-wrap" aria-hidden="true">
-    <div class="ticker-inner">
-      <span>✦ singer-songwriter</span>
-      <span>✦ music for film &amp; tv</span>
-      <span>✦ creative mentor</span>
-      <span>✦ mess is medicine</span>
-      <span>✦ songwriter since birth, probably</span>
-      <span>✦ singer-songwriter</span>
-      <span>✦ music for film &amp; tv</span>
-      <span>✦ creative mentor</span>
-      <span>✦ mess is medicine</span>
-      <span>✦ songwriter since birth, probably</span>
-    </div>
-  </div>
 
   <!-- ── FEATURED LIVE PERFORMANCE ── -->
   <section class="music-section" id="live">
@@ -75,8 +59,16 @@ import Layout from '../layouts/Layout.astro';
   <section class="music-section" id="shows" style="padding-top:20px;text-align:center">
     <span class="annotation">come hear it in person</span>
     <h2>Live shows &amp; booking</h2>
-    <p>Want to catch a show or have me play yours? Let's make some noise.</p>
+    <p>More Austin dates coming soon. Want me to play yours?</p>
     <a href="/contact" class="btn btn-primary">Shows &amp; booking →</a>
+    <div class="past-shows">
+      <h3>Recent shows · Austin, TX</h3>
+      <ul>
+        <li><time datetime="2026-11-28">Nov 28, 2026</time><span>Starfruit Lounge</span></li>
+        <li><time datetime="2026-11-15">Nov 15, 2026</time><span>Private house show</span></li>
+        <li><time datetime="2026-09-25">Sep 25, 2026</time><span>SWRFA</span></li>
+      </ul>
+    </div>
   </section>
 
   <!-- ── WORKSHOPS (SECONDARY) ── -->
@@ -107,3 +99,12 @@ import Layout from '../layouts/Layout.astro';
   </div>
 
 </Layout>
+
+<style>
+  .past-shows { max-width: 620px; margin: 42px auto 0; text-align: left; }
+  .past-shows h3 { text-align: center; margin-bottom: 16px; }
+  .past-shows ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(42,21,9,.25); }
+  .past-shows li { display: grid; grid-template-columns: minmax(110px, .8fr) 1.5fr; gap: 18px; align-items: baseline; padding: 14px 4px; border-bottom: 1px solid rgba(42,21,9,.25); }
+  .past-shows time { font-size: .85rem; opacity: .8; }
+  @media (max-width: 480px) { .past-shows li { gap: 10px; grid-template-columns: 100px 1fr; font-size: .9rem; } }
+</style>
