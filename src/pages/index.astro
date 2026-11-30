@@ -4,9 +4,9 @@ import PastShows from '../components/PastShows.astro';
 ---
 
 <Layout
-  title="Justina Shandler"
+  title="Justina Shandler — Austin Singer-Songwriter & Pianist"
   activePage="home"
-  description="Big feelings with terrible manners. Music for people exhausted by the performance of being human. Your mess is medicine."
+  description="Justina Shandler is an Austin, Texas singer-songwriter and pianist. Big feelings with terrible manners. Listen to original music and find live shows."
   ogImage="/images/hero-portrait-2026.jpg"
 >
 
@@ -17,6 +17,7 @@ import PastShows from '../components/PastShows.astro';
       <h1 class="home-name">Justina<br>Shandler.</h1>
       <svg class="scribble-hero" viewBox="0 0 360 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 7 C 55 1, 110 13, 175 6 C 240 0, 300 12, 358 7" stroke="#c4783a" stroke-width="2.5" stroke-linecap="round"/></svg>
       <p class="home-roles">Big feelings with terrible manners.</p>
+      <p class="artist-descriptor">Singer-songwriter &amp; pianist · Austin, TX</p>
       <p class="hero-cred">✦ top 2% streamed songwriter · Muso.AI 2026</p>
       <p class="home-bio">I make music for people exhausted by the performance of being human. I welcome your shame, your contradictions, your reckless heart, and your desire to be loved as is. Your mess is medicine.</p>
       <svg class="doodle-arrow" width="52" height="38" viewBox="0 0 52 38" fill="none" aria-hidden="true"><path d="M6 5 C 14 4, 38 16, 44 30" stroke="#c4783a" stroke-width="2.2" stroke-linecap="round"/><path d="M37 27 L44 30 L40 22" stroke="#c4783a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -31,19 +32,22 @@ import PastShows from '../components/PastShows.astro';
   </section>
 
   <!-- ── FEATURED LIVE PERFORMANCE ── -->
+  <div class="cream-band">
   <section class="music-section" id="live">
     <span class="annotation">the real deal, live at the piano</span>
     <h2>Shinier — live</h2>
-    <div class="yt-frame" style="max-width:950px;margin:24px auto 0">
+    <div class="yt-frame feature-video">
       <iframe src="https://www.youtube.com/embed/Hvs8yhVUXIo" title="Justina Shandler — Shinier (live)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
     </div>
   </section>
+
+  </div>
 
   <!-- ── RECORDED MUSIC ── -->
   <section class="music-section" id="music">
     <div class="music-layout">
       <div class="music-photo-wrap">
-        <img src="/images/studio-2.jpg" alt="Justina in the studio" class="studio-photo">
+        <img src="/images/studio-2.jpg" alt="Justina in the studio" class="studio-photo" loading="lazy">
       </div>
       <div class="music-content">
         <span class="annotation">the recorded stuff</span>
@@ -54,16 +58,50 @@ import PastShows from '../components/PastShows.astro';
         </div>
       </div>
     </div>
+    <div class="featured-songs">
+      <span class="annotation">a few places to start</span>
+      <h2>Pick your emotional adventure.</h2>
+      <div class="song-grid">
+        <article class="song-card">
+          <a href="https://justinashandler.bandcamp.com/track/love-yourself-harder" target="_blank" rel="noopener noreferrer">
+            <img src="https://f4.bcbits.com/img/a3928282201_10.jpg" alt="Artwork for *justina, remember" loading="lazy" width="320" height="320" />
+          </a>
+          <h3>Love Yourself Harder</h3>
+          <p class="song-note">For the chronic over-giver.</p>
+          <a href="https://justinashandler.bandcamp.com/track/love-yourself-harder" target="_blank" rel="noopener noreferrer">Listen →</a>
+        </article>
+        <article class="song-card">
+          <a href="https://justinashandler.bandcamp.com/album/taking-back-my-love" target="_blank" rel="noopener noreferrer">
+            <img src="https://f4.bcbits.com/img/a4018639465_10.jpg" alt="Taking Back My Love artwork" loading="lazy" width="320" height="320" />
+          </a>
+          <h3>Taking Back My Love</h3>
+          <p class="song-note">For the moment you finally choose yourself.</p>
+          <a href="https://justinashandler.bandcamp.com/album/taking-back-my-love" target="_blank" rel="noopener noreferrer">Listen →</a>
+        </article>
+        <article class="song-card">
+          <a href="https://open.spotify.com/track/4TxlASEn16WJHfbNWswqK1" target="_blank" rel="noopener noreferrer">
+            <img src="https://f4.bcbits.com/img/a3928282201_10.jpg" alt="Artwork for *justina, remember" loading="lazy" width="320" height="320" />
+          </a>
+          <h3>Full of Magic</h3>
+          <p class="song-note">For the nights when being human is a lot.</p>
+          <a href="https://open.spotify.com/track/4TxlASEn16WJHfbNWswqK1" target="_blank" rel="noopener noreferrer">Listen →</a>
+        </article>
+      </div>
+      <p><a href="https://open.spotify.com/artist/6nafo2qIWXzs72eSj1ZJMw" target="_blank" rel="noopener noreferrer">More music on Spotify →</a></p>
+    </div>
   </section>
 
   <!-- ── LIVE SHOWS ── -->
-  <section class="music-section" id="shows" style="padding-top:20px;text-align:center">
+  <div class="plum-band">
+  <section class="music-section" id="shows" style="text-align:center">
     <span class="annotation">come hear it in person</span>
     <h2>Live shows &amp; booking</h2>
     <p>More Austin dates coming soon. Want me to play yours?</p>
     <a href="/shows" class="btn btn-primary">Shows &amp; booking →</a>
     <PastShows />
   </section>
+
+  </div>
 
   <!-- ── WORKSHOPS (SECONDARY) ── -->
   <section class="music-section" style="text-align:center;padding-top:24px;padding-bottom:48px">
@@ -74,7 +112,9 @@ import PastShows from '../components/PastShows.astro';
   </section>
 
   <!-- ── EMAIL SIGNUP ── -->
-  <section class="email-signup-home">
+  <section class="email-signup-home newsletter-copy">
+    <h2>Infrequent correspondence from a frequent feeler.</h2>
+    <p>New songs, upcoming shows, unsolicited musings. A reasonable amount of nonsense.</p>
     <script async data-uid="d99a3f9d87" src="https://justina-shandler.kit.com/d99a3f9d87/index.js"></script>
   </section>
 
@@ -99,5 +139,27 @@ import PastShows from '../components/PastShows.astro';
   @media (max-width: 900px) {
     .home-hero-img { margin-top: 28px; }
     .home-hero-img .hero-portrait { width: 100%; max-width: 600px; }
+  }
+  .artist-descriptor { font-size: .95rem; font-weight: 600; margin: -8px 0 14px; }
+  .cream-band { background: var(--cream); }
+  .plum-band { background: #45283f; color: var(--cream); }
+  .plum-band .annotation { color: #f4cada; }
+  .plum-band .btn-primary { background: var(--cream); color: #45283f; border-color: var(--cream); }
+  .plum-band :global(.past-shows ul), .plum-band :global(.past-shows li) { border-color: rgba(250,247,238,.3); }
+  .feature-video { max-width: 950px; margin: 24px auto 0; aspect-ratio: 16 / 9; padding-bottom: 0; }
+  .feature-video iframe { border: 0; }
+  .featured-songs { margin-top: 64px; }
+  .song-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; margin: 24px 0; }
+  .song-card { min-width: 0; background: var(--cream); padding: 14px 14px 20px; border-radius: 4px; }
+  .song-card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; background: #e4c8d5; }
+  .song-card h3 { margin: 16px 0 4px; }
+  .song-note { font-family: 'Reenie Beanie', cursive; font-size: 1.6rem; line-height: 1.1; margin: 8px 0 16px; }
+  .featured-songs a { color: var(--text); text-underline-offset: 4px; }
+  .newsletter-copy { text-align: center; background: var(--cream); }
+  .newsletter-copy h2, .newsletter-copy > p { max-width: 640px; margin-left: auto; margin-right: auto; }
+  .newsletter-copy > p { margin-bottom: 28px; }
+  @media (max-width: 650px) {
+    .song-grid { grid-template-columns: 1fr; max-width: 360px; margin-left: auto; margin-right: auto; }
+    .featured-songs { margin-top: 40px; }
   }
 </style>
