@@ -12,11 +12,12 @@ interface Props {
 const {
   title,
   activePage,
-  description = "I write songs to remind us of our brilliance. I teach people how to mine their own life for truth, beauty, and messy expression. I take your \"writer's block\" excuse personally.",
-  ogImage = "/images/hero-main.png"
+  description = "Justina Shandler is an Austin, Texas singer-songwriter and pianist. Big feelings with terrible manners.",
+  ogImage = "/images/hero-portrait-2026.jpg"
 } = Astro.props;
 
 const siteUrl = "https://justinashandler.com";
+const pageUrl = new URL(Astro.url.pathname, siteUrl).href;
 ---
 
 <!doctype html>
@@ -26,6 +27,7 @@ const siteUrl = "https://justinashandler.com";
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>
   <meta name="description" content={description}>
+  <link rel="canonical" href={pageUrl}>
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -33,7 +35,7 @@ const siteUrl = "https://justinashandler.com";
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content={siteUrl}>
+  <meta property="og:url" content={pageUrl}>
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
   <meta property="og:image" content={`${siteUrl}${ogImage}`}>
@@ -60,9 +62,10 @@ const siteUrl = "https://justinashandler.com";
   <nav class="nav">
     <a class="nav-logo" href="/">Justina Shandler</a>
     <ul class="nav-links">
+      <li><a href="/#music">Music</a></li>
       <li><a class={activePage === 'shows' ? 'active' : ''} aria-current={activePage === 'shows' ? 'page' : undefined} href="/shows">Shows</a></li>
       <li><a class={activePage === 'about' ? 'active' : ''} href="/about">About</a></li>
-      <li><a class={activePage === 'mess-is-medicine' ? 'active' : ''} href="/mess-is-medicine">Workshops &amp; Challenges</a></li>
+      <li><a class={activePage === 'mess-is-medicine' ? 'active' : ''} href="/mess-is-medicine">Workshops</a></li>
       <li><a class={activePage === 'contact' ? 'active' : ''} href="/contact">Contact</a></li>
     </ul>
   </nav>
@@ -75,7 +78,7 @@ const siteUrl = "https://justinashandler.com";
 </html>
 
 <style>
-  @media (max-width: 600px) {
+  @media (max-width: 768px) {
     .nav { flex-wrap: wrap; gap: 10px; }
     .nav-links { flex-wrap: wrap; row-gap: 8px; column-gap: 16px; }
     .nav-logo { flex: 0 0 100%; }
