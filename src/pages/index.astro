@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import PastShows from '../components/PastShows.astro';
 ---
 
 <Layout
@@ -60,15 +61,8 @@ import Layout from '../layouts/Layout.astro';
     <span class="annotation">come hear it in person</span>
     <h2>Live shows &amp; booking</h2>
     <p>More Austin dates coming soon. Want me to play yours?</p>
-    <a href="/contact" class="btn btn-primary">Shows &amp; booking →</a>
-    <div class="past-shows">
-      <h3>Recent shows · Austin, TX</h3>
-      <ul>
-        <li><time datetime="2026-11-28">Nov 28, 2026</time><span>Starfruit Lounge</span></li>
-        <li><time datetime="2026-11-15">Nov 15, 2026</time><span>Private house show</span></li>
-        <li><time datetime="2026-09-25">Sep 25, 2026</time><span>SWRFA</span></li>
-      </ul>
-    </div>
+    <a href="/shows" class="btn btn-primary">Shows &amp; booking →</a>
+    <PastShows />
   </section>
 
   <!-- ── WORKSHOPS (SECONDARY) ── -->
@@ -101,12 +95,6 @@ import Layout from '../layouts/Layout.astro';
 </Layout>
 
 <style>
-  .past-shows { max-width: 620px; margin: 42px auto 0; text-align: left; }
-  .past-shows h3 { text-align: center; margin-bottom: 16px; }
-  .past-shows ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(42,21,9,.25); }
-  .past-shows li { display: grid; grid-template-columns: minmax(110px, .8fr) 1.5fr; gap: 18px; align-items: baseline; padding: 14px 4px; border-bottom: 1px solid rgba(42,21,9,.25); }
-  .past-shows time { font-size: .85rem; opacity: .8; }
-  @media (max-width: 480px) { .past-shows li { gap: 10px; grid-template-columns: 100px 1fr; font-size: .9rem; } }
   .home-hero-img .hero-portrait { width: 100%; max-width: 650px; height: auto; right: 0; display: block; }
   @media (max-width: 900px) {
     .home-hero-img { margin-top: 28px; }
