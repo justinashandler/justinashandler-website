@@ -119,6 +119,19 @@ import PastShows from '../components/PastShows.astro';
     <a href="/mess-is-medicine" class="btn btn-ghost">Explore workshops &amp; challenges →</a>
   </section>
 
+  <!-- ── ARTIST NEWSLETTER ── -->
+  <section class="artist-newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+    <div class="newsletter-inner">
+      <span class="annotation">let's keep in touch</span>
+      <h2 id="newsletter-heading">Infrequent correspondence from a frequent feeler.</h2>
+      <p>New songs, upcoming shows, unsolicited musings. A reasonable amount of nonsense.</p>
+      <div class="newsletter-form">
+        <script is:inline async data-uid="7b32feb93d" src="https://justina-shandler.kit.com/7b32feb93d/index.js"></script>
+      </div>
+      <p class="newsletter-aside">Low frequency. High feelings.</p>
+    </div>
+  </section>
+
   <!-- ── INSTAGRAM ── -->
   <div class="instagram-section">
     <h2>enter at your own risk</h2>
@@ -166,4 +179,12 @@ import PastShows from '../components/PastShows.astro';
     .song-grid { grid-template-columns: 1fr; max-width: 360px; margin-left: auto; margin-right: auto; }
     .featured-songs { margin-top: 40px; }
   }
+  .artist-newsletter { background: var(--cream); text-align: center; padding: 64px 24px; }
+  .newsletter-inner { max-width: 680px; margin: 0 auto; }
+  .newsletter-inner h2 { font-size: clamp(1.6rem, 2.8vw, 2.4rem); margin: 12px 0 16px; }
+  .newsletter-inner > p { max-width: 540px; margin: 0 auto 24px; }
+  .newsletter-form { max-width: 560px; margin: 0 auto; }
+  .newsletter-form :global(.formkit-form) { max-width: 100% !important; margin: 0 auto !important; }
+  .newsletter-inner .newsletter-aside { font-size: .85rem; margin: 16px auto 0; opacity: .75; }
+  @media (max-width: 480px) { .artist-newsletter { padding: 48px 20px; } }
 </style>
