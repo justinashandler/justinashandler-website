@@ -71,26 +71,26 @@ import PastShows from '../components/PastShows.astro';
       <h2>Pick your emotional adventure.</h2>
       <div class="song-grid">
         <article class="song-card">
+          <h3>The chronic over-giver</h3>
           <a href="https://justinashandler.bandcamp.com/track/love-yourself-harder" target="_blank" rel="noopener noreferrer">
             <img src="https://f4.bcbits.com/img/a3928282201_10.jpg" alt="Artwork for *justina, remember" loading="lazy" width="320" height="320" />
           </a>
-          <h3>The chronic over-giver</h3>
           <p class="song-note">Love Yourself Harder</p>
           <a href="https://justinashandler.bandcamp.com/track/love-yourself-harder" target="_blank" rel="noopener noreferrer">Listen →</a>
         </article>
         <article class="song-card">
+          <h3>Finally choosing yourself</h3>
           <a href="https://justinashandler.bandcamp.com/album/taking-back-my-love" target="_blank" rel="noopener noreferrer">
             <img src="https://f4.bcbits.com/img/a4018639465_10.jpg" alt="Taking Back My Love artwork" loading="lazy" width="320" height="320" />
           </a>
-          <h3>Finally choosing yourself</h3>
           <p class="song-note">Taking Back My Love</p>
           <a href="https://justinashandler.bandcamp.com/album/taking-back-my-love" target="_blank" rel="noopener noreferrer">Listen →</a>
         </article>
         <article class="song-card">
+          <h3>Being human is a lot</h3>
           <a href="https://open.spotify.com/track/4TxlASEn16WJHfbNWswqK1" target="_blank" rel="noopener noreferrer">
             <img src="https://f4.bcbits.com/img/a3928282201_10.jpg" alt="Artwork for *justina, remember" loading="lazy" width="320" height="320" />
           </a>
-          <h3>Being human is a lot</h3>
           <p class="song-note">Full of Magic</p>
           <a href="https://open.spotify.com/track/4TxlASEn16WJHfbNWswqK1" target="_blank" rel="noopener noreferrer">Listen →</a>
         </article>
@@ -156,9 +156,10 @@ import PastShows from '../components/PastShows.astro';
   .feature-video iframe { border: 0; }
   .featured-songs { margin-top: 64px; }
   .song-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; margin: 24px 0; }
-  .song-card { min-width: 0; background: var(--cream); padding: 14px 14px 20px; border-radius: 4px; }
+  .song-card { display: flex; flex-direction: column; min-width: 0; background: var(--cream); padding: 14px 14px 20px; border-radius: 4px; }
   .song-card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; background: #e4c8d5; }
-  .song-card h3 { font-family: 'Bitter', serif; font-weight: 600; font-size: 1.15rem; line-height: 1.3; margin: 16px 0 4px; }
+  .song-card h3 { font-family: 'Bitter', serif; font-weight: 600; font-size: 1.15rem; line-height: 1.3; margin: 0 0 12px; }
+  .song-card h3 { min-height: 2.6em; display: flex; align-items: center; }
   .song-note { font-size: .92rem; line-height: 1.45; margin: 8px 0 16px; opacity: .85; }
   .featured-songs a { color: var(--text); text-underline-offset: 4px; }
   @media (max-width: 650px) {
