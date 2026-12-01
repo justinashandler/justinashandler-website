@@ -64,8 +64,8 @@ const pageUrl = new URL(Astro.url.pathname, siteUrl).href;
     <ul class="nav-links">
       <li><a href="/#music">Music</a></li>
       <li><a class={activePage === 'shows' ? 'active' : ''} aria-current={activePage === 'shows' ? 'page' : undefined} href="/shows">Shows</a></li>
-      <li><a class={activePage === 'about' ? 'active' : ''} href="/about">About</a></li>
       <li><a class={activePage === 'mess-is-medicine' ? 'active' : ''} href="/mess-is-medicine">Workshops</a></li>
+      <li><a class={activePage === 'about' ? 'active' : ''} href="/about">About</a></li>
       <li><a class={activePage === 'contact' ? 'active' : ''} href="/contact">Contact</a></li>
     </ul>
   </nav>
