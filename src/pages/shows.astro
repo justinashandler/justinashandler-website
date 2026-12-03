@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PastShows from '../components/PastShows.astro';
+import UpcomingShows from '../components/UpcomingShows.astro';
 ---
 <Layout title="Shows & Booking — Justina Shandler" activePage="shows"
   description="Catch Austin-based singer-songwriter and pianist Justina Shandler live, or inquire about booking a performance."
@@ -13,9 +14,9 @@ import PastShows from '../components/PastShows.astro';
       <a class="btn btn-primary" href="#booking">Book a show ↓</a>
     </header>
 
-    <section class="schedule" aria-labelledby="upcoming-heading">
-      <h2 id="upcoming-heading">Upcoming shows</h2>
-      <p>More dates coming soon. Follow me on <a href="https://www.instagram.com/justinashandler/" target="_blank" rel="noopener noreferrer">Instagram</a> for announcements.</p>
+    <section class="schedule" aria-label="Show schedule">
+      <UpcomingShows />
+      <p>Follow me on <a href="https://www.instagram.com/justinashandler/" target="_blank" rel="noopener noreferrer">Instagram</a> for announcements.</p>
       <PastShows heading="Past shows · Austin, TX" />
     </section>
 
