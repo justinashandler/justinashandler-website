@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PastShows from '../components/PastShows.astro';
+import UpcomingShows from '../components/UpcomingShows.astro';
 ---
 
 <Layout
@@ -104,7 +105,8 @@ import PastShows from '../components/PastShows.astro';
   <section class="music-section" id="shows" style="text-align:center">
     <span class="annotation">come hear me in person</span>
     <h2>Live shows &amp; booking</h2>
-    <p>More Austin dates coming soon. Want me to play yours?</p>
+    <UpcomingShows />
+    <p>Want me to play your event?</p>
     <a href="/shows" class="btn btn-primary">Shows &amp; booking →</a>
     <PastShows />
   </section>
