@@ -4,7 +4,7 @@ interface Props {
 }
 const { heading = 'Upcoming shows' } = Astro.props;
 const shows = [
-  { date: '2026-12-05', datetime: '2026-12-05T13:30:00-06:00', label: 'Saturday, Dec 5, 2026', time: '1:30 PM', venue: "Austin Waldorf School’s Winter Fair", location: 'Austin, TX' },
+  { date: '2026-12-05', datetime: '2026-12-05T13:30:00-06:00', label: 'Saturday, Dec 5, 2026', time: '1:30 PM', venue: "Austin Waldorf School’s Winter Fair", location: 'Austin, TX', url: 'https://www.austinwaldorf.org/community/festivals-celebrations/winter-fair' },
 ];
 ---
 <div class="upcoming-shows">
@@ -13,7 +13,7 @@ const shows = [
     {shows.map(show => (
       <li>
         <time datetime={show.datetime}>{show.label}<br />{show.time}</time>
-        <div><strong>{show.venue}</strong><br /><span class="show-location">{show.location}</span></div>
+        <div><strong><a href={show.url} target="_blank" rel="noopener noreferrer">{show.venue}</a></strong><br /><span class="show-location">{show.location}</span></div>
       </li>
     ))}
   </ul>
@@ -23,6 +23,7 @@ const shows = [
   .upcoming-shows h2 { text-align: center; font-size: 1.5rem; margin-bottom: 16px; }
   .upcoming-shows ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid currentColor; }
   .upcoming-shows li { display: grid; grid-template-columns: minmax(110px,.8fr) 1.5fr; gap: 18px; align-items: center; padding: 18px 4px; border-bottom: 1px solid currentColor; }
+  .upcoming-shows a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
   .upcoming-shows time, .show-location { font-size: .85rem; opacity: .85; }
   @media(max-width:480px) { .upcoming-shows li { grid-template-columns: 105px 1fr; gap: 10px; font-size: .9rem; } }
 </style>
