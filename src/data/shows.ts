@@ -9,6 +9,10 @@ export interface Show {
 }
 
 export const shows: Show[] = [
+  { date: '2026-12-12', label: 'Dec 12, 2026', venue: 'Private show' },
+  { date: '2026-12-18', label: 'Dec 18, 2026', venue: 'Private show' },
+  { date: '2026-12-19', label: 'Dec 19, 2026', venue: 'Private show' },
+  { date: '2026-12-24', label: 'Dec 24, 2026', venue: 'Private show' },
   { date: '2026-12-05', label: 'Dec 5, 2026', time: '1:30 PM', datetime: '2026-12-05T13:30:00-06:00', venue: "Austin Waldorf School’s Winter Fair", location: 'Austin, TX', url: 'https://www.austinwaldorf.org/community/festivals-celebrations/winter-fair' },
   { date: '2026-11-28', label: 'Nov 28, 2026', venue: 'Starfruit Lounge', location: 'Austin, TX' },
   { date: '2026-11-15', label: 'Nov 15, 2026', venue: 'Private house show', location: 'Austin, TX' },
